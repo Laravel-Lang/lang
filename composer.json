@@ -27,7 +27,7 @@
         "laravel-lang/library": "self.version",
         "laravel-lang/publisher": "self.version"
     },
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
     "prefer-stable": true,
     "config": {
         "policy": {
@@ -43,7 +43,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "20.0.x-dev"
+            "dev-main": "20.999"
         }
     }
 }

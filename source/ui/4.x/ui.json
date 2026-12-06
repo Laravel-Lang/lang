@@ -1,7 +1,6 @@
 {
     "A fresh verification link has been sent to your email address.": "A fresh verification link has been sent to your email address.",
     "Before proceeding, please check your email for a verification link.": "Before proceeding, please check your email for a verification link.",
-    "click here to request another": "click here to request another",
     "Confirm Password": "Confirm Password",
     "Dashboard": "Dashboard",
     "Email Address": "Email Address",
@@ -18,5 +17,6 @@
     "Send Password Reset Link": "Send Password Reset Link",
     "Toggle navigation": "Toggle navigation",
     "Verify Your Email Address": "Verify Your Email Address",
-    "You are logged in!": "You are logged in!"
+    "You are logged in!": "You are logged in!",
+    "click here to request another": "click here to request another"
 }

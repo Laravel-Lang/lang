@@ -3,6 +3,7 @@
     "Passkey not recognized. It may have been removed from your account.": "Passkey not recognized. It may have been removed from your account.",
     "Passkey registration session expired. Please try again.": "Passkey registration session expired. Please try again.",
     "Passkey verification session expired. Please try again.": "Passkey verification session expired. Please try again.",
+    "This passkey can no longer be used. Please remove it from your account and register a new one.": "This passkey can no longer be used. Please remove it from your account and register a new one.",
     "Unable to register passkey. Please try again.": "Unable to register passkey. Please try again.",
     "Unable to register this passkey.": "Unable to register this passkey.",
     "Unable to sign in with this account.": "Unable to sign in with this account.",
